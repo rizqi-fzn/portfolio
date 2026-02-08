@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Rizqi Tsalats Fauzan</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Rizqi Tsalats Fauzan</div>
+
+    <ul class="nav-links">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#projects">Proyek</a></li>
+      <li><a href="#organization">Pengalaman</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="assets/profile.jpg" alt="Foto Profil Rizqi" class="profile-img">
+    <h1>Rizqi Tsalats Fauzan</h1>
+    <p>Mahasiswa Teknik Komputer | Software & Intelligent Systems</p>
+    <a href="#projects" class="btn">Lihat Proyek</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>Tentang Saya</h2>
+    <p>
+      Mahasiswa Teknik Komputer semester 6 dengan minat pada pengembangan perangkat lunak,
+      kecerdasan buatan, dan sistem berbasis IoT. Terbiasa mengimplementasikan
+      konsep akademik ke dalam proyek nyata secara terstruktur, disiplin, dan
+      berorientasi pada pemecahan masalah.
+    </p>
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects" class="section">
+  <h2>Proyek Akademik</h2>
+
+  <div class="project-grid">
+
+    <!-- 1. Sistem Deteksi Kesehatan Berbasis AI -->
+    <div class="card">
+      <img src="assets/projects/web deteksi dini.jpg" alt="Sistem Deteksi Kesehatan AI" class="project-img">
+      <h3>Sistem Deteksi Kesehatan Berbasis AI</h3>
+      <p>
+        Sistem deteksi kesehatan berbasis analisis citra lidah, sklera, dan kuku
+        dengan pendekatan dua tahap untuk klasifikasi penyakit.
+      </p>
+      <ul>
+        <li>YOLOv8 untuk deteksi objek</li>
+        <li>EfficientNet-B3 untuk klasifikasi penyakit</li>
+        <li>Pengembangan platform web menggunakan metode Agile</li>
+      </ul>
+      <span class="tech">Python · YOLOv8 · EfficientNet · Deep Learning</span>
+    </div>
+
+    <!-- 2. Sentara -->
+    <div class="card">
+      <img src="assets/projects/sentara.png" alt="Sentara App" class="project-img">
+      <h3>Sentara – Aplikasi Pelaporan Kekerasan</h3>
+      <p>
+        Aplikasi mobile lintas platform yang dirancang untuk pelaporan kekerasan
+        secara aman serta penyediaan layanan konseling daring.
+      </p>
+      <ul>
+        <li>Dikembangkan menggunakan Flutter</li>
+        <li>Mekanisme pelaporan aman dan menjaga privasi pengguna</li>
+        <li>Integrasi layanan konseling online</li>
+      </ul>
+      <span class="tech">Flutter · Mobile Development · UX</span>
+    </div>
+
+    <!-- 3. Monitoring Tangki -->
+    <div class="card">
+      <img src="assets/projects/monitoring tangki.jpg" alt="Monitoring Tangki BBM" class="project-img">
+      <h3>Sistem Monitoring Stok Tangki BBM</h3>
+      <p>
+        Sistem monitoring stok bahan bakar berbasis IoT untuk memantau
+        ketersediaan bensin dalam tangki secara real-time.
+      </p>
+      <ul>
+        <li>Mikrokontroler ESP32</li>
+        <li>Sensor HC-SR04 dan DHT11</li>
+        <li>Output LED dan buzzer sebagai indikator</li>
+      </ul>
+      <span class="tech">ESP32 · IoT · Sensor · Web Server</span>
+    </div>
+
+    <!-- 4. Binaragam -->
+    <div class="card">
+      <img src="assets/projects/web binaragam.png" alt="Binaragam" class="project-img">
+      <h3>Binaragam – Website Katalog Produk</h3>
+      <p>
+        Website katalog produk berbasis Laravel yang menyediakan sistem
+        manajemen produk, diskon, dan admin secara terpusat.
+      </p>
+      <ul>
+        <li>CRUD produk dan diskon</li>
+        <li>Manajemen admin</li>
+      </ul>
+      <span class="tech">Laravel · PHP · MySQL </span>
+    </div>
+
+    <!-- 5. EventHub -->
+    <div class="card">
+      <img src="assets/projects/web eventhub.png" alt="EventHub" class="project-img">
+      <h3>EventHub – Sistem Manajemen Kegiatan Mahasiswa</h3>
+      <p>
+        Sistem Informasi Manajemen Kegiatan dan Event Organisasi Mahasiswa
+        berbasis web untuk meningkatkan efisiensi dan transparansi pengelolaan.
+      </p>
+      <ul>
+        <li>Web user menggunakan PHP Native</li>
+        <li>Dashboard admin berbasis Java Desktop (CRUD)</li>
+        <li>Manajemen event dan pendaftaran peserta</li>
+      </ul>
+      <span class="tech">PHP · Java · MySQL · OOP</span>
+    </div>
+
+    <!-- 6. SBK -->
+    <div class="card">
+      <img src="assets/projects/sbk.jpeg" alt="Sistem Pendeteksi Gempa" class="project-img">
+      <h3>Sistem Pendeteksi Gempa</h3>
+      <p>
+        Sistem pendeteksi gempa berbasis mikrokontroler untuk mendeteksi getaran
+        secara real-time dan memberikan peringatan dini.
+      </p>
+      <ul>
+        <li>Mikrokontroler ATmega28</li>
+        <li>Sensor getar SW420</li>
+        <li>Output buzzer dan tampilan LCD</li>
+      </ul>
+      <span class="tech">Embedded System · ATmega · Sensor</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Organization Experience -->
+<section id="organization" class="section">
+  <h2>Pengalaman Organisasi</h2>
+
+  <div class="project-grid">
+
+    <!-- CARD 1 : STAFF KOMISI KEPENGAWASAN (KHUSUS) -->
+
+    <div class="card experience reveal">
+      <h3>Himpunan Mahasiswa Teknik Komputer UPI</h3>
+      <p><strong>Staff Komisi Kepengawasan</strong><br>
+        Februari 2025 – Januari 2026
+      </p>
+
+      <ul>
+        <li>Mengawasi dan mengevaluasi kinerja Departemen PSDO</li>
+        <li>Menelaah laporan bulanan dan program kerja</li>
+        <li>Memastikan kesesuaian program dengan tujuan organisasi</li>
+      </ul>
+
+      <div class="card-divider"></div>
+
+      <h4>Surat Keputusan (SK Jabatan)</h4>
+      <div class="pdf-wrapper">
+        <iframe src="assets/sk/SK-HIMA-TEKKOM-2025.pdf"></iframe>
+      </div>
+      <a href="assets/sk/SK-HIMA-TEKKOM-2025.pdf" target="_blank" class="pdf-link">
+        <i class="fas fa-file-pdf"></i> Buka SK (PDF)
+      </a>
+
+      <div class="card-divider"></div>
+
+      <h4>Dokumentasi Kegiatan</h4>
+      <div class="doc-grid">
+        
+        <img src="assets/dokumentasi/kepengawasan-2.JPG" class="zoomable">
+        <img src="assets/dokumentasi/kepengawasan-3.JPG" class="zoomable">
+      </div>
+
+      <div class="card-divider"></div>
+
+      <h4>Sertifikat Program Kerja</h4>
+      <div class="doc-grid">
+        <img src="assets/certificates/kepengawasan-proker-1.jpeg" class="zoomable">
+        <img src="assets/certificates/kepengawasan-proker-2.jpeg" class="zoomable">
+        <img src="assets/certificates/kepengawasan-proker-3.jpeg" class="zoomable">
+        <img src="assets/certificates/kepengawasan-proker-4.jpeg" class="zoomable">
+        <img src="assets/certificates/kepengawasan-proker-5.jpeg" class="zoomable">
+      </div>
+
+    </div>
+
+
+    <!-- CARD 2 : STAFF MENTOR MOKAKU -->
+    <div class="card">
+      <h3>Badan Eksekutif Mahasiswa UPI Kampus di Cibiru</h3>
+      <p><strong>Staff Divisi Mentor MOKAKU 2025</strong><br>
+        Juli 2025 – Agustus 2025
+      </p>
+
+      <ul>
+        <li>Menyusun dan menyiapkan program mentoring mahasiswa baru</li>
+        <li>Melaksanakan pendampingan adaptasi akademik dan sosial</li>
+        <li>Mengevaluasi efektivitas program mentoring</li>
+      </ul>
+
+      <h4>Dokumentasi Kegiatan</h4>
+      <div class="doc-grid">
+        <img src="assets/dokumentasi/mokaku-1.jpg" class="zoomable">
+        <img src="assets/dokumentasi/mokaku-2.jpg" class="zoomable">
+      </div>
+
+      <h4>Sertifikat</h4>
+      <div class="doc-grid cert-grid">
+        <img src="assets/certificates/mokaku-sertifikat.jpeg" class="zoomable">
+      </div>
+    </div>
+
+    <!-- CARD 3 : STAFF DIVISI ACARA -->
+    <div class="card">
+      <h3>Himpunan Mahasiswa Teknik Komputer UPI</h3>
+      <p><strong>Staff Divisi Acara Masa Bimbingan Teknik Komputer 2024</strong><br>
+        Oktober 2024 – November 2024
+      </p>
+
+      <ul>
+        <li>Berperan dalam perencanaan dan pelaksanaan kegiatan mahasiswa baru</li>
+        <li>Mengawal rangkaian acara agar berjalan sesuai jadwal</li>
+        <li>Berkoordinasi dengan panitia, dosen, dan peserta</li>
+      </ul>
+
+      <h4>Dokumentasi Kegiatan</h4>
+      <div class="doc-grid">
+        <img src="assets/dokumentasi/mabim-1.jpg" class="zoomable">
+        <img src="assets/dokumentasi/mabim-3.jpg" class="zoomable">
+      </div>
+
+      <h4>Sertifikat</h4>
+      <div class="doc-grid cert-grid">
+        <img src="assets/certificates/mabim-sertifikat.jpg" class="zoomable">
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Keahlian</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>PHP</span>
+      <span>MySQL</span>
+      <span>Python</span>
+      <span>OOP</span>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Kontak</h2>
+
+    <p>
+      <i class="fas fa-envelope"></i>
+      <a href="mailto:rizqitsalatsfauzan@gmail.com">
+        rizqitsalatsfauzan@gmail.com
+      </a>
+    </p>
+
+    <p>
+      <i class="fab fa-linkedin"></i>
+      <a href="https://www.linkedin.com/in/rizqitsalatsfzn" target="_blank">
+        rizqitsalatsfzn
+      </a>
+    </p>
+
+    <p>
+      <i class="fab fa-instagram"></i>
+      <a href="https://www.instagram.com/rizqifzn.t" target="_blank">
+        @rizqifzn.t
+      </a>
+    </p>
+
+    <p>
+      <i class="fab fa-github"></i>
+      <a href="https://github.com/rizqi-fzn" target="_blank">
+        github.com/rizqi-fzn
+      </a>
+    </p>
+  </section>
+
+  <!-- ===== IMAGE ZOOM MODAL ===== -->
+  <div id="imageModal" class="img-modal">
+    <span class="img-modal-close">&times;</span>
+    <img id="modalImage">
+  </div>
+
+
+  <footer class="footer">
+    © 2026 Rizqi Tsalats Fauzan
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
