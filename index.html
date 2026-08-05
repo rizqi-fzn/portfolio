@@ -20,8 +20,9 @@
 
     <ul class="nav-links">
       <li><a href="#about">Tentang</a></li>
+      <li><a href="#experience">Kerja / Magang</a></li>
       <li><a href="#projects">Proyek</a></li>
-      <li><a href="#organization">Pengalaman</a></li>
+      <li><a href="#organization">Organisasi</a></li>
       <li><a href="#skills">Keahlian</a></li>
       <li><a href="#contact">Kontak</a></li>
     </ul>
@@ -37,23 +38,56 @@
   <section class="hero">
     <img src="assets/profile.jpg" alt="Foto Profil Rizqi" class="profile-img">
     <h1>Rizqi Tsalats Fauzan</h1>
-    <p>Mahasiswa Teknik Komputer | Software & Intelligent Systems</p>
-    <a href="#projects" class="btn">Lihat Proyek</a>
+    <p>Mahasiswa Teknik Komputer | Fullstack Developer & AI Enthusiast</p>
+    <a href="#experience" class="btn">Lihat Pengalaman</a>
   </section>
 
   <!-- About -->
   <section id="about" class="section">
     <h2>Tentang Saya</h2>
     <p>
-      Mahasiswa Teknik Komputer semester 6 dengan minat pada pengembangan perangkat lunak,
-      kecerdasan buatan, dan sistem berbasis IoT. Terbiasa mengimplementasikan
-      konsep akademik ke dalam proyek nyata secara terstruktur, disiplin, dan
-      berorientasi pada pemecahan masalah.
+      Mahasiswa Teknik Komputer semester 7 dengan keahlian teknis dalam pengembangan aplikasi (Web & Mobile), Rekayasa Kecerdasan Buatan (AI), serta integrasi Internet of Things (IoT). Memiliki pengalaman profesional sebagai Fullstack Developer dalam mengelola basis data yang aman dan membangun dashboard pemantauan berskala enterprise. Terbiasa mengimplementasikan konsep akademik ke dalam proyek nyata secara terstruktur, disiplin, dan berorientasi pada pemecahan masalah.
     </p>
   </section>
 
-  <!-- Projects -->
+  
+  <!-- Work Experience (NEW) -->
+<section id="experience" class="section">
+  <h2>Pengalaman Kerja / Magang</h2>
 
+  <div class="project-grid">
+    <div class="card experience reveal">
+      
+      <!-- WADAH FLEXBOX KITA (MULAI) -->
+      <div class="experience-wrapper">
+        
+        <!-- KOTAK TEKS DI KIRI -->
+        <div class="experience-text">
+          <h3>Telkomsel Regional Jawa Barat, Bandung</h3>
+          <p><strong>Fullstack Developer Intern - Service Quality Assurance</strong><br>
+            Mei 2026 – Juli 2026
+          </p>
+
+          <ul>
+            <li>Merancang dan mengembangkan <em>dashboard monitoring traffic</em> secara <em>end-to-end</em> (Fullstack) untuk memfasilitasi pemantauan data operasional secara <em>real-time</em>.</li>
+            <li>Membangun sistem <em>dashboard</em> menggunakan framework CodeIgniter dan mengelola integrasi data operasional perusahaan dari basis data PostgreSQL secara aman menggunakan DBeaver melalui akses jaringan VPN.</li>
+          </ul>
+        </div>
+
+        <!-- KOTAK FOTO DI KANAN -->
+        <div class="experience-photo">
+          <!-- Pastikan nama file fotonya sesuai dengan yang ada di laptopmu -->
+          <img src="assets/dokumentasi/magang-1.jpg" alt="Dokumentasi Magang Telkomsel" class="mentor-img">
+        </div>
+
+      </div>
+      <!-- WADAH FLEXBOX KITA (SELESAI) -->
+
+    </div>
+  </div>
+</section>
+
+  <!-- Projects -->
   <section id="projects" class="section">
   <h2>Proyek Akademik</h2>
 
@@ -72,7 +106,7 @@
         <li>EfficientNet-B3 untuk klasifikasi penyakit</li>
         <li>Pengembangan platform web menggunakan metode Agile</li>
       </ul>
-      <span class="tech">Python · YOLOv8 · EfficientNet · Deep Learning</span>
+      <span class="tech">Python · YOLOv8 · EfficientNet-B3 · Deep Learning</span>
     </div>
 
     <!-- 2. Sentara -->
@@ -88,7 +122,7 @@
         <li>Mekanisme pelaporan aman dan menjaga privasi pengguna</li>
         <li>Integrasi layanan konseling online</li>
       </ul>
-      <span class="tech">Flutter · Mobile Development · UX</span>
+      <span class="tech">Flutter · Dart · Mobile Development · UX</span>
     </div>
 
     <!-- 3. Monitoring Tangki -->
@@ -101,10 +135,10 @@
       </p>
       <ul>
         <li>Mikrokontroler ESP32</li>
-        <li>Sensor HC-SR04 dan DHT11</li>
+        <li>Sensor Ultrasonik (HC-SR04) dan DHT11</li>
         <li>Output LED dan buzzer sebagai indikator</li>
       </ul>
-      <span class="tech">ESP32 · IoT · Sensor · Web Server</span>
+      <span class="tech">ESP32 · C++ · IoT · Web Server</span>
     </div>
 
     <!-- 4. Binaragam -->
@@ -117,9 +151,9 @@
       </p>
       <ul>
         <li>CRUD produk dan diskon</li>
-        <li>Manajemen admin</li>
+        <li>Manajemen dashboard admin</li>
       </ul>
-      <span class="tech">Laravel · PHP · MySQL </span>
+      <span class="tech">Laravel · PHP · MySQL</span>
     </div>
 
     <!-- 5. EventHub -->
@@ -164,7 +198,6 @@
   <div class="project-grid">
 
     <!-- CARD 1 : STAFF KOMISI KEPENGAWASAN (KHUSUS) -->
-
     <div class="card experience reveal">
       <h3>Himpunan Mahasiswa Teknik Komputer UPI</h3>
       <p><strong>Staff Komisi Kepengawasan</strong><br>
@@ -176,22 +209,12 @@
         <li>Menelaah laporan bulanan dan program kerja</li>
         <li>Memastikan kesesuaian program dengan tujuan organisasi</li>
       </ul>
-
-      <div class="card-divider"></div>
-
-      <h4>Surat Keputusan (SK Jabatan)</h4>
-      <div class="pdf-wrapper">
-        <iframe src="assets/sk/SK-HIMA-TEKKOM-2025.pdf"></iframe>
-      </div>
-      <a href="assets/sk/SK-HIMA-TEKKOM-2025.pdf" target="_blank" class="pdf-link">
-        <i class="fas fa-file-pdf"></i> Buka SK (PDF)
-      </a>
+  
 
       <div class="card-divider"></div>
 
       <h4>Dokumentasi Kegiatan</h4>
       <div class="doc-grid">
-        
         <img src="assets/dokumentasi/kepengawasan-2.JPG" class="zoomable">
         <img src="assets/dokumentasi/kepengawasan-3.JPG" class="zoomable">
       </div>
@@ -200,13 +223,13 @@
 
       <h4>Sertifikat Program Kerja</h4>
       <div class="doc-grid">
+        <img src="assets/certificates/hima.jpg" class="zoomable">
         <img src="assets/certificates/kepengawasan-proker-1.jpeg" class="zoomable">
         <img src="assets/certificates/kepengawasan-proker-2.jpeg" class="zoomable">
         <img src="assets/certificates/kepengawasan-proker-3.jpeg" class="zoomable">
         <img src="assets/certificates/kepengawasan-proker-4.jpeg" class="zoomable">
         <img src="assets/certificates/kepengawasan-proker-5.jpeg" class="zoomable">
       </div>
-
     </div>
 
 
@@ -260,23 +283,25 @@
       </div>
     </div>
 
-
   </div>
 </section>
-
-
 
   <!-- Skills -->
   <section id="skills" class="section">
     <h2>Keahlian</h2>
     <div class="skills">
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>JavaScript</span>
+      <span>CodeIgniter</span>
+      <span>Laravel</span>
+      <span>Flutter</span>
       <span>PHP</span>
-      <span>MySQL</span>
       <span>Python</span>
-      <span>OOP</span>
+      <span>Dart</span>
+      <span>C++</span>
+      <span>PostgreSQL</span>
+      <span>MySQL</span>
+      <span>YOLOv8 & EfficientNet</span>
+      <span>ESP32 & IoT</span>
+      <span>HTML/CSS/JS</span>
     </div>
   </section>
 
@@ -318,7 +343,6 @@
     <span class="img-modal-close">&times;</span>
     <img id="modalImage">
   </div>
-
 
   <footer class="footer">
     © 2026 Rizqi Tsalats Fauzan
